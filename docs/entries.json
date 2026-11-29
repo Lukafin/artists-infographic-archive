@@ -37,7 +37,7 @@
     },
     "format_counts": {
       "infographic": 275,
-      "podcast": 53,
+      "podcast": 54,
       "interactive_site": 1
     }
   },
@@ -104,8 +104,18 @@
       "source_count": 2,
       "search_text": "kako zvok potuje od strune do ušesa? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
       "formats": [
-        "infographic"
-      ]
+        "infographic",
+        "podcast"
+      ],
+      "podcast": {
+        "url": "audio/9ddfcfb7f78dddbe120578da6af56b9e3c870595b7f3d7fe49417b90cbf49d49.m4a",
+        "title": "Kako zvok potuje od strune do ušesa?",
+        "language": "sl",
+        "mime_type": "audio/mp4",
+        "duration_seconds": 410.877,
+        "source": "NotebookLM",
+        "companion_id": "0e266720e75b26346eb1d1932188220e2efe36289c072365823a343e31a61a72"
+      }
     },
     {
       "date": "2026-11-28",
