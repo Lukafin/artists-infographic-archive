@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 274,
+    "total_entries": 275,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 240
+      "age_6": 241
     },
     "category_counts": {
-      "school_poster": 86,
+      "school_poster": 87,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,82 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 225,
+      "sl": 226,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 274,
+      "infographic": 275,
       "podcast": 53,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-11-29",
+      "person": "Kako zvok potuje od strune do ušesa?",
+      "filename": "KakoZvokPotujeOdStruneDoUsesa-sl.png",
+      "image_filename": "KakoZvokPotujeOdStruneDoUsesa-sl.png",
+      "sources": [
+        "https://openstax.org/books/physics/pages/13-1-types-of-waves",
+        "https://www.nidcd.nih.gov/health/how-do-we-hear"
+      ],
+      "original_article_url": null,
+      "title": "Kako zvok potuje od strune do ušesa?",
+      "summary": "Nihajoča struna in telo kitare povzročita nihanje okoliškega zraka. Zvok se po zraku širi kot val zgoščin in razredčin: delci nihajo sem in tja, ne potujejo od kitare do ušesa. V ušesu zanihajo bobnič in slušne koščice; v polžu nastanejo živčni signali, ki jih možgani prepoznajo kot zvok.",
+      "age_suitability_details": {
+        "age_6": "Razume, da struna zaniha, zrak prenese nihanje, uho pa pomaga slišati zvok.",
+        "age_13": "Razlikuje lokalno nihanje delcev zraka od širjenja vzdolžnega zvočnega vala in opiše pot prek bobniča do polža.",
+        "adult": "Poveže tlačne spremembe v zraku, mehanski prenos prek srednjega ušesa in pretvorbo v živčne signale v notranjem ušesu."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "84796bee-49d2-4bd1-885b-60e1b280ff63",
+      "_kind": "native",
+      "_source_mtime": 1795932288.6523135,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 2,
+      "search_text": "kako zvok potuje od strune do ušesa? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-11-28",
       "person": "Kako potujejo semena?",
