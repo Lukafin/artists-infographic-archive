@@ -1,4 +1,13 @@
 {
+  "podcast": {
+    "url": "audio/63465fcc26263772a01875c28936a2c6abfe87039c3dce14ce50b5b9bc0cadd6.m4a",
+    "title": "Koliko poti vodi do zaklada?",
+    "language": "sl",
+    "mime_type": "audio/mp4",
+    "duration_seconds": 366.759,
+    "source": "NotebookLM",
+    "companion_id": "05eabbb44b06ea35e488a75af4d650c5ad08650185c35f13318b9c10cc4962d4"
+  },
   "date": "2026-11-30",
   "person": "Koliko poti vodi do zaklada?",
   "image_filename": "KolikoPotiVodiDoZaklada-sl.png",
