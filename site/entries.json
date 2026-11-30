@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 275,
+    "total_entries": 276,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 241
+      "age_6": 242
     },
     "category_counts": {
-      "school_poster": 87,
+      "school_poster": 88,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,82 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 226,
+      "sl": 227,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 275,
+      "infographic": 276,
       "podcast": 54,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-11-30",
+      "person": "Koliko poti vodi do zaklada?",
+      "filename": "KolikoPotiVodiDoZaklada-sl.png",
+      "image_filename": "KolikoPotiVodiDoZaklada-sl.png",
+      "sources": [
+        "https://nrich.maths.org/problems/getting-round-city",
+        "https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html"
+      ],
+      "original_article_url": null,
+      "title": "Koliko poti vodi do zaklada?",
+      "summary": "Po mreži s tremi koraki v desno in dvema navzgor vodi do zaklada deset različnih poti. Število poti do križišča dobimo s seštevanjem števil na sosednjih križiščih levo in spodaj. Vse dovoljene poti imajo pet korakov, razlikujejo pa se po njihovem vrstnem redu.",
+      "age_suitability_details": {
+        "age_6": "Sledi črtam proti desni in navzgor ter opazi, da lahko do istega zaklada pride po različnih poteh.",
+        "age_13": "Prešteje poti po mreži s seštevanjem prispevkov z leve in od spodaj ter primerja različna zaporedja enakih korakov.",
+        "adult": "Poveže rekurzivno štetje monotonih mrežnih poti z binomskimi koeficienti in loči število poti od dolžine posamezne poti."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "644c9fac-1cd4-4c6d-a065-041730baaf1a",
+      "_kind": "native",
+      "_source_mtime": 1796018759.4142606,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 2,
+      "search_text": "koliko poti vodi do zaklada? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-11-29",
       "person": "Kako zvok potuje od strune do ušesa?",

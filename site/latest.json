@@ -1,24 +1,15 @@
 {
-  "podcast": {
-    "url": "audio/9ddfcfb7f78dddbe120578da6af56b9e3c870595b7f3d7fe49417b90cbf49d49.m4a",
-    "title": "Kako zvok potuje od strune do ušesa?",
-    "language": "sl",
-    "mime_type": "audio/mp4",
-    "duration_seconds": 410.877,
-    "source": "NotebookLM",
-    "companion_id": "0e266720e75b26346eb1d1932188220e2efe36289c072365823a343e31a61a72"
-  },
-  "date": "2026-11-29",
-  "person": "Kako zvok potuje od strune do ušesa?",
-  "image_filename": "KakoZvokPotujeOdStruneDoUsesa-sl.png",
+  "date": "2026-11-30",
+  "person": "Koliko poti vodi do zaklada?",
+  "image_filename": "KolikoPotiVodiDoZaklada-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://openstax.org/books/physics/pages/13-1-types-of-waves",
-    "https://www.nidcd.nih.gov/health/how-do-we-hear"
+    "https://nrich.maths.org/problems/getting-round-city",
+    "https://discrete.openmathbooks.org/dmoi4/sec_counting-pascal.html"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -29,7 +20,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 275,
+  "total_entries": 276,
   "total_pages": 28,
   "per_page": 10
 }
