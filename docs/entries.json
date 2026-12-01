@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 276,
+    "total_entries": 277,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 242
+      "age_6": 243
     },
     "category_counts": {
-      "school_poster": 88,
+      "school_poster": 89,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,83 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 227,
+      "sl": 228,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 276,
+      "infographic": 277,
       "podcast": 55,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-01",
+      "person": "Komet, asteroid ali meteor?",
+      "filename": "KometAsteroidAliMeteor-sl.png",
+      "image_filename": "KometAsteroidAliMeteor-sl.png",
+      "sources": [
+        "https://spaceplace.nasa.gov/asteroid-or-meteor/en/",
+        "https://spaceplace.nasa.gov/comets/en/",
+        "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+      ],
+      "original_article_url": null,
+      "title": "Komet, asteroid ali meteor?",
+      "summary": "Komet vsebuje led, prah in kamnino; blizu Sonca sprošča plin in prah. Asteroid je kamnito ali kovinsko telo v tiru okoli Sonca. Majhen trden delec v vesolju imenujemo meteoroid; njegova svetla sled v ozračju je meteor ali utrinek. Če del poti skozi ozračje preživi in doseže tla, je meteorit.",
+      "age_suitability_details": {
+        "age_6": "Loči komet z repom, asteroid in utrinek ter spozna, da utrinek ni zvezda.",
+        "age_13": "Razlikuje meteoroid v vesolju, svetlobni pojav meteorja v ozračju in meteorit na tleh ter poveže kometov rep s segrevanjem blizu Sonca.",
+        "adult": "Razlikuje sestavo in obnašanje malih teles Osončja od atmosferskega pojava ter upošteva, da preživetje delca do tal ni samoumevno."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "8144433b-d3e6-4ecb-aa59-cd09681f4ade",
+      "_kind": "native",
+      "_source_mtime": 1796105095.2044544,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 3,
+      "search_text": "komet, asteroid ali meteor? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-11-30",
       "person": "Koliko poti vodi do zaklada?",
