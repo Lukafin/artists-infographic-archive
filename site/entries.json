@@ -37,7 +37,7 @@
     },
     "format_counts": {
       "infographic": 277,
-      "podcast": 55,
+      "podcast": 56,
       "interactive_site": 1
     }
   },
@@ -105,8 +105,18 @@
       "source_count": 3,
       "search_text": "komet, asteroid ali meteor? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
       "formats": [
-        "infographic"
-      ]
+        "infographic",
+        "podcast"
+      ],
+      "podcast": {
+        "url": "audio/64a418638c5ed6add7d9bb7bde908fe36c21e5b0fa161623bda60430d5bb397b.m4a",
+        "title": "Komet, asteroid ali meteor?",
+        "language": "sl",
+        "mime_type": "audio/mp4",
+        "duration_seconds": 343.284,
+        "source": "NotebookLM",
+        "companion_id": "1974638491c217efbcb29a254b265a45ad8178d75761664d670995cb0578a8e5"
+      }
     },
     {
       "date": "2026-11-30",
