@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 277,
+    "total_entries": 278,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 243
+      "age_6": 244
     },
     "category_counts": {
-      "school_poster": 89,
+      "school_poster": 90,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,83 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 228,
+      "sl": 229,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 277,
+      "infographic": 278,
       "podcast": 56,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-02",
+      "person": "Prijaznost v spletnem klepetu",
+      "filename": "PrijaznostVSpletnemKlepetu-sl.png",
+      "image_filename": "PrijaznostVSpletnemKlepetu-sl.png",
+      "sources": [
+        "https://safe.si/nasveti/obnasanje-na-spletu/spletni-in-mobilni-bonton",
+        "https://www.safe.si/nasveti/obnasanje-na-spletu/spletno-klepetanje",
+        "https://www.safe.si/nasveti/spletno-in-mobilno-trpincenje/spletno-in-mobilno-trpincenje-10-naj-nasvetov"
+      ],
+      "original_article_url": null,
+      "title": "Prijaznost v spletnem klepetu",
+      "summary": "Prijaznost v spletnem klepetu pomeni spoštljiv odnos tudi brez neposrednega pogleda v obraz. Trije izmišljeni primeri pokažejo, kako izraziti nestrinjanje brez žalitve, prositi za pojasnilo in se opravičiti. Pred pošiljanjem sporočilo še enkrat preberemo; pri ponavljajočem se žaljenju se obrnemo na odraslega, ki mu zaupamo.",
+      "age_suitability_details": {
+        "age_6": "S konkretnimi primeri spozna prijazno nestrinjanje, vprašanje za pojasnilo in opravičilo.",
+        "age_13": "Razlikuje namen in učinek besedila brez tona glasu ter zna popraviti sporočilo in poiskati pomoč pri žaljenju.",
+        "adult": "Poveže spoštljivo spletno komunikacijo z empatijo, popravo škode in mejami odgovornosti otroka ob nadlegovanju."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "c03a9d29-c265-4016-9334-f5638dcbbff6",
+      "_kind": "native",
+      "_source_mtime": 1796191528.2788978,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 3,
+      "search_text": "prijaznost v spletnem klepetu school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-01",
       "person": "Komet, asteroid ali meteor?",

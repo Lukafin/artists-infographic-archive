@@ -1,25 +1,16 @@
 {
-  "podcast": {
-    "url": "audio/64a418638c5ed6add7d9bb7bde908fe36c21e5b0fa161623bda60430d5bb397b.m4a",
-    "title": "Komet, asteroid ali meteor?",
-    "language": "sl",
-    "mime_type": "audio/mp4",
-    "duration_seconds": 343.284,
-    "source": "NotebookLM",
-    "companion_id": "1974638491c217efbcb29a254b265a45ad8178d75761664d670995cb0578a8e5"
-  },
-  "date": "2026-12-01",
-  "person": "Komet, asteroid ali meteor?",
-  "image_filename": "KometAsteroidAliMeteor-sl.png",
+  "date": "2026-12-02",
+  "person": "Prijaznost v spletnem klepetu",
+  "image_filename": "PrijaznostVSpletnemKlepetu-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://spaceplace.nasa.gov/asteroid-or-meteor/en/",
-    "https://spaceplace.nasa.gov/comets/en/",
-    "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+    "https://safe.si/nasveti/obnasanje-na-spletu/spletni-in-mobilni-bonton",
+    "https://www.safe.si/nasveti/obnasanje-na-spletu/spletno-klepetanje",
+    "https://www.safe.si/nasveti/spletno-in-mobilno-trpincenje/spletno-in-mobilno-trpincenje-10-naj-nasvetov"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -30,7 +21,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 277,
+  "total_entries": 278,
   "total_pages": 28,
   "per_page": 10
 }
