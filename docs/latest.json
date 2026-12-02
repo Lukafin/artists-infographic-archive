@@ -1,4 +1,13 @@
 {
+  "podcast": {
+    "url": "audio/abba59e51ae03b43c64e1a5dddff416b316584df94834eaba37b3467d8fdc387.m4a",
+    "title": "Prijaznost v spletnem klepetu",
+    "language": "sl",
+    "mime_type": "audio/mp4",
+    "duration_seconds": 343.957,
+    "source": "NotebookLM",
+    "companion_id": "85672bd4364a9afeea209d2e4c6f692137599b57e2efac8baa1f8389a2ceb07f"
+  },
   "date": "2026-12-02",
   "person": "Prijaznost v spletnem klepetu",
   "image_filename": "PrijaznostVSpletnemKlepetu-sl.png",
