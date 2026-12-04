@@ -1,25 +1,15 @@
 {
-  "podcast": {
-    "url": "audio/abba59e51ae03b43c64e1a5dddff416b316584df94834eaba37b3467d8fdc387.m4a",
-    "title": "Prijaznost v spletnem klepetu",
-    "language": "sl",
-    "mime_type": "audio/mp4",
-    "duration_seconds": 343.957,
-    "source": "NotebookLM",
-    "companion_id": "85672bd4364a9afeea209d2e4c6f692137599b57e2efac8baa1f8389a2ceb07f"
-  },
-  "date": "2026-12-02",
-  "person": "Prijaznost v spletnem klepetu",
-  "image_filename": "PrijaznostVSpletnemKlepetu-sl.png",
+  "date": "2026-12-04",
+  "person": "Zakaj ima kaktus bodice?",
+  "image_filename": "ZakajImaKaktusBodice-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://safe.si/nasveti/obnasanje-na-spletu/spletni-in-mobilni-bonton",
-    "https://www.safe.si/nasveti/obnasanje-na-spletu/spletno-klepetanje",
-    "https://www.safe.si/nasveti/spletno-in-mobilno-trpincenje/spletno-in-mobilno-trpincenje-10-naj-nasvetov"
+    "https://home.nps.gov/sagu/learn/nature/cacti-and-desert-succulents.htm",
+    "https://www.desertmuseum.org/fileexchange/fileexchange/saguaro3.pdf"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -30,7 +20,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 278,
+  "total_entries": 279,
   "total_pages": 28,
   "per_page": 10
 }
