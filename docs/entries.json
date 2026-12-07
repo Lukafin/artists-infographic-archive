@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 281,
+    "total_entries": 282,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 247
+      "age_6": 248
     },
     "category_counts": {
-      "school_poster": 93,
+      "school_poster": 94,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,82 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 232,
+      "sl": 233,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 281,
+      "infographic": 282,
       "podcast": 57,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-07",
+      "person": "Zakaj po blisku zaslišimo grom?",
+      "filename": "ZakajPoBliskuZaslisimoGrom-sl.png",
+      "image_filename": "ZakajPoBliskuZaslisimoGrom-sl.png",
+      "sources": [
+        "https://www.nesdis.noaa.gov/about/k-12-education/severe-weather/what-causes-lightning-and-thunder",
+        "https://www.weather.gov/safety/lightning-science-thunder"
+      ],
+      "original_article_url": null,
+      "title": "Zakaj po blisku zaslišimo grom?",
+      "summary": "Strela je električna razelektritev. Zrak ob njej se sunkovito segreje in razširi, zato nastane zvočni val, ki ga slišimo kot grom. Blisk opazimo prej, ker svetloba potuje hitreje od zvoka. Plakat razlago poveže z umikom v zaprto stavbo in čakanjem vsaj 30 minut po zadnjem gromu.",
+      "age_suitability_details": {
+        "age_6": "Spozna, zakaj blisk vidi prej, kot zasliši grom, in da se ob grmenju umakne v zaprto stavbo.",
+        "age_13": "Poveže električno razelektritev, sunkovito raztezanje segretega zraka in nastanek zvočnega vala.",
+        "adult": "Razlikuje nastanek svetlobe in tlačnega vala od njunega časa prihoda ter razume omejitve varnosti med nevihto."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "84b5f199-f470-4ea0-9535-dc72f09b06b8",
+      "_kind": "native",
+      "_source_mtime": 1796623541.6683102,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 2,
+      "search_text": "zakaj po blisku zaslišimo grom? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-06",
       "person": "Zakaj ladja iz jekla plava?",
