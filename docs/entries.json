@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 283,
+    "total_entries": 284,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 249
+      "age_6": 250
     },
     "category_counts": {
-      "school_poster": 95,
+      "school_poster": 96,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,82 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 234,
+      "sl": 235,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 283,
+      "infographic": 284,
       "podcast": 57,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-09",
+      "person": "Zakaj se ptice selijo?",
+      "filename": "ZakajSePticeSelijo-sl.png",
+      "image_filename": "ZakajSePticeSelijo-sl.png",
+      "sources": [
+        "https://www.rspb.org.uk/birds-and-wildlife/swallow",
+        "https://www.bto.org/understanding-birds/articles/bird-migration"
+      ],
+      "original_article_url": null,
+      "title": "Zakaj se ptice selijo?",
+      "summary": "Ptice se selijo zaradi sezonsko spremenljive hrane in razmer za gnezdenje. Primer evropske kmečke lastovke poveže obilje poletnih žuželk in hranjenje mladičev, jesensko zmanjšanje hrane, prezimovanje v Afriki in pomladno vrnitev. Krajši dnevi so eden od signalov za odhod. Varna postajališča omogočajo počitek in hranjenje; vse ptice se ne selijo.",
+      "age_suitability_details": {
+        "age_6": "Na primeru lastovke poveže poletne žuželke, hranjenje mladičev in selitev tja, kjer je pozimi dovolj hrane.",
+        "age_13": "Razlikuje vzroke selitve od signalov za odhod ter poveže sezonske vire, razmnoževanje in varna postajališča.",
+        "adult": "Razume selitev kot prilagoditev sezonski razpoložljivosti virov, ob razlikah med vrstami in pomenu ohranjanja povezanih habitatov."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "b9d4e206-7000-4d2e-8a29-0aaab9dce80c",
+      "_kind": "native",
+      "_source_mtime": 1796796434.8833444,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 2,
+      "search_text": "zakaj se ptice selijo? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-08",
       "person": "Kozorog ni gams",
