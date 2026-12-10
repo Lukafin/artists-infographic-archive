@@ -1,15 +1,16 @@
 {
-  "date": "2026-12-09",
-  "person": "Zakaj se ptice selijo?",
-  "image_filename": "ZakajSePticeSelijo-sl.png",
+  "date": "2026-12-10",
+  "person": "Digitalna sled: kaj ostane za menoj?",
+  "image_filename": "DigitalnaSledKajOstaneZaMenoj-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://www.rspb.org.uk/birds-and-wildlife/swallow",
-    "https://www.bto.org/understanding-birds/articles/bird-migration"
+    "https://www.esafety.gov.au/young-people/digital-footprint",
+    "https://www.esafety.gov.au/kids/I-want-help-with/personal-information-online",
+    "https://www.nsw.gov.au/education-and-training/digital-citizenship/healthy-online-habits/digital-footprint"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -20,7 +21,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 284,
+  "total_entries": 285,
   "total_pages": 29,
   "per_page": 10
 }

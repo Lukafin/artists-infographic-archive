@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 284,
+    "total_entries": 285,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 250
+      "age_6": 251
     },
     "category_counts": {
-      "school_poster": 96,
+      "school_poster": 97,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,83 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 235,
+      "sl": 236,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 284,
+      "infographic": 285,
       "podcast": 57,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-10",
+      "person": "Digitalna sled: kaj ostane za menoj?",
+      "filename": "DigitalnaSledKajOstaneZaMenoj-sl.png",
+      "image_filename": "DigitalnaSledKajOstaneZaMenoj-sl.png",
+      "sources": [
+        "https://www.esafety.gov.au/young-people/digital-footprint",
+        "https://www.esafety.gov.au/kids/I-want-help-with/personal-information-online",
+        "https://www.nsw.gov.au/education-and-training/digital-citizenship/healthy-online-habits/digital-footprint"
+      ],
+      "original_article_url": null,
+      "title": "Digitalna sled: kaj ostane za menoj?",
+      "summary": "Digitalna sled so podatki, ki jih puščamo s spletnimi dejavnostmi. Primer deljenja risbe pokaže, da lahko kopija ostane pri drugih tudi po izbrisu izvirnika. Pred deljenjem preverimo osebne podatke, dovoljenje ljudi na fotografiji in občinstvo objave. Z odraslim preverimo zasebnost in poiščemo pomoč, kadar nas kaj skrbi.",
+      "age_suitability_details": {
+        "age_6": "Na primeru deljene risbe razume, da lahko drugi ohranijo kopijo, in se pred deljenjem obrne na zaupanja vrednega odraslega.",
+        "age_13": "Poveže spletne dejavnosti z digitalno sledjo ter razlikuje izbris izvirnika, kopije, osebne podatke in nastavitve zasebnosti.",
+        "adult": "Razume omejen nadzor nad nadaljnjim širjenjem objav, pomen soglasja in odgovorno upravljanje digitalne identitete."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "6c1ff867-7438-4ea6-896e-949f0851ebf4",
+      "_kind": "native",
+      "_source_mtime": 1796882894.539797,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 3,
+      "search_text": "digitalna sled: kaj ostane za menoj? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-09",
       "person": "Zakaj se ptice selijo?",
