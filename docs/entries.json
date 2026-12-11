@@ -37,7 +37,7 @@
     },
     "format_counts": {
       "infographic": 286,
-      "podcast": 57,
+      "podcast": 58,
       "interactive_site": 1
     }
   },
@@ -105,8 +105,18 @@
       "source_count": 3,
       "search_text": "gozdni detektiv: smreka, jelka ali macesen? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
       "formats": [
-        "infographic"
-      ]
+        "infographic",
+        "podcast"
+      ],
+      "podcast": {
+        "url": "audio/ad713ad95720aa037028cc2b86735dd7dcd5f258ac7f05134c36c104f1c4d28f.m4a",
+        "title": "Gozdni detektiv: smreka, jelka ali macesen?",
+        "language": "sl",
+        "mime_type": "audio/mp4",
+        "duration_seconds": 369.917,
+        "source": "NotebookLM",
+        "companion_id": "b78eaa4eb90ff2fec16a61b4fce9b146ce7d83a4f787332a24861ffc7a306fa2"
+      }
     },
     {
       "date": "2026-12-10",
