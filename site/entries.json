@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 286,
+    "total_entries": 287,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 252
+      "age_6": 253
     },
     "category_counts": {
-      "school_poster": 98,
+      "school_poster": 99,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,84 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 237,
+      "sl": 238,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 286,
+      "infographic": 287,
       "podcast": 58,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-12",
+      "person": "Kako deluje vremenska postaja?",
+      "filename": "KakoDelujeVremenskaPostaja-sl.png",
+      "image_filename": "KakoDelujeVremenskaPostaja-sl.png",
+      "sources": [
+        "https://meteo.arso.gov.si/met/sl/climate/automatic-stations/description/",
+        "https://meteo.arso.gov.si/uploads/meteo/help/sl/razlaga_spremenljivk.html",
+        "https://climate.isws.illinois.edu/statecli/instruments/weather_instruments.htm",
+        "https://www.ncei.noaa.gov/access/crn/instruments.html"
+      ],
+      "original_article_url": null,
+      "title": "Kako deluje vremenska postaja?",
+      "summary": "Vremenska postaja z več tipali meri stanje ozračja. Termometer meri temperaturo zraka v °C, vetromer hitrost vetra v m/s, dežemer količino dežja v mm v določenem času, barometer pa zračni tlak v hPa. Bela prezračevana zaščita varuje temperaturno tipalo pred neposrednim soncem. Zbiralnik beleži meritve in jih postaja pošlje meteorologom; meritev ni isto kot napoved.",
+      "age_suitability_details": {
+        "age_6": "Poveže termometer, vetromer, dežemer in barometer z vremenskimi pojavi, ki jih merijo.",
+        "age_13": "Razlikuje temperaturo, hitrost vetra, količino dežja in tlak ter njihove enote in pomen časovnega intervala.",
+        "adult": "Razume vlogo zaščite temperaturnega tipala, samodejnega beleženja in prenosa podatkov ter razliko med meritvijo in napovedjo."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "0ec77be1-53b3-405d-981d-9b70838dd825",
+      "_kind": "native",
+      "_source_mtime": 1797055588.7011719,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 4,
+      "search_text": "kako deluje vremenska postaja? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-11",
       "person": "Gozdni detektiv: smreka, jelka ali macesen?",

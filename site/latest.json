@@ -1,25 +1,17 @@
 {
-  "podcast": {
-    "url": "audio/ad713ad95720aa037028cc2b86735dd7dcd5f258ac7f05134c36c104f1c4d28f.m4a",
-    "title": "Gozdni detektiv: smreka, jelka ali macesen?",
-    "language": "sl",
-    "mime_type": "audio/mp4",
-    "duration_seconds": 369.917,
-    "source": "NotebookLM",
-    "companion_id": "b78eaa4eb90ff2fec16a61b4fce9b146ce7d83a4f787332a24861ffc7a306fa2"
-  },
-  "date": "2026-12-11",
-  "person": "Gozdni detektiv: smreka, jelka ali macesen?",
-  "image_filename": "GozdniDetektivSmrekaJelkaAliMacesen-sl.png",
+  "date": "2026-12-12",
+  "person": "Kako deluje vremenska postaja?",
+  "image_filename": "KakoDelujeVremenskaPostaja-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://www.lesarius.si/sl/drevesa-slovenije",
-    "https://biologija.fnm.um.si/wp-content/uploads/2021/03/Zacetno-naravoslovje-z-metodiko.pdf",
-    "https://www.zgs.si/assets/uploads/files/vsebine/8/9/rozkinapotvodnik.pdf"
+    "https://meteo.arso.gov.si/met/sl/climate/automatic-stations/description/",
+    "https://meteo.arso.gov.si/uploads/meteo/help/sl/razlaga_spremenljivk.html",
+    "https://climate.isws.illinois.edu/statecli/instruments/weather_instruments.htm",
+    "https://www.ncei.noaa.gov/access/crn/instruments.html"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -30,7 +22,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 286,
+  "total_entries": 287,
   "total_pages": 29,
   "per_page": 10
 }
