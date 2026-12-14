@@ -1,15 +1,16 @@
 {
-  "date": "2026-12-13",
-  "person": "Kako drevo raste v širino?",
-  "image_filename": "KakoDrevoRasteVSirino-sl.png",
+  "date": "2026-12-14",
+  "person": "Kako narisati zemljevid svoje sobe?",
+  "image_filename": "KakoNarisatiZemljevidSvojeSobe-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://naturalresources.extension.iastate.edu/post/everyone-knows-wood-good-what-wood-exactly",
-    "https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-age-tree"
+    "https://education.nationalgeographic.org/resource/mapping-the-classroom/",
+    "https://education.nationalgeographic.org/resource/map/",
+    "https://www.rgs.org/schools/resources-for-schools/map-skills/map-skills-year-four"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -20,7 +21,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 288,
+  "total_entries": 289,
   "total_pages": 29,
   "per_page": 10
 }
