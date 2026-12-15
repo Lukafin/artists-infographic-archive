@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 289,
+    "total_entries": 290,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 255
+      "age_6": 256
     },
     "category_counts": {
-      "school_poster": 101,
+      "school_poster": 102,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,83 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 240,
+      "sl": 241,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 289,
+      "infographic": 290,
       "podcast": 58,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-15",
+      "person": "Kako raketa poleti v vesolje?",
+      "filename": "KakoRaketaPoletiVVesolje-sl.png",
+      "image_filename": "KakoRaketaPoletiVVesolje-sl.png",
+      "sources": [
+        "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/",
+        "https://spaceplace.nasa.gov/launching-into-space/en/",
+        "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket-grades-k-4/"
+      ],
+      "original_article_url": null,
+      "title": "Kako raketa poleti v vesolje?",
+      "summary": "Raketni motor izmetava vroče pline skozi šobo; potisk deluje na raketo v nasprotni smeri. Za vzlet mora potisk premagati težo. Kemična raketa nosi gorivo in oksidant, zato lahko deluje tudi brez okoliškega zraka. Doseganje vesolja ni enako kroženju okoli Zemlje: za tirnico je potrebna tudi dovolj velika hitrost vstran.",
+      "age_suitability_details": {
+        "age_6": "Razume, da raketa izmetava pline v eno smer in se premika v drugo.",
+        "age_13": "Poveže potisk, težo, šobo ter gorivo in oksidant z vzletom in delovanjem v vakuumu.",
+        "adult": "Razlikuje izmet reakcijske mase, pogoj za vzlet in doseganje orbitalne hitrosti ter omejitve poenostavljenega prikaza."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "06702226-3527-4e3d-a650-8e7e74a9f5ef",
+      "_kind": "native",
+      "_source_mtime": 1797314682.893961,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 3,
+      "search_text": "kako raketa poleti v vesolje? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-14",
       "person": "Kako narisati zemljevid svoje sobe?",
