@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 290,
+    "total_entries": 291,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 256
+      "age_6": 257
     },
     "category_counts": {
-      "school_poster": 102,
+      "school_poster": 103,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,83 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 241,
+      "sl": 242,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 290,
+      "infographic": 291,
       "podcast": 58,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-16",
+      "person": "Kako se vede obiskovalec narodnega parka?",
+      "filename": "KakoSeVedeObiskovalecNarodnegaParka-sl.png",
+      "image_filename": "KakoSeVedeObiskovalecNarodnegaParka-sl.png",
+      "sources": [
+        "https://www.tnp.si/sl/obisk-parka/informacije-za-obiskovalce/pravila-obnasanja/",
+        "https://www.tnp.si/media/1416/10_napotkov_za_odgovorno_in_skrbno_obiskovanje_narave.pdf",
+        "https://natura2000.gov.si/novica/vas-odgovoren-obisk-triglavskega-narodnega-parka-prispeva-k-ohranjanju-narave/"
+      ],
+      "original_article_url": null,
+      "title": "Kako se vede obiskovalec narodnega parka?",
+      "summary": "Prijazen sprehod skozi Triglavski narodni park pokaže obzirno obiskovanje: hodimo po označenih poteh, upoštevamo zapore, govorimo tiho in živali opazujemo od daleč brez hranjenja. Pes je na povodcu, vse odpadke odnesemo domov, v visokogorskih jezerih pa se ne kopamo niti mi niti psi.",
+      "age_suitability_details": {
+        "age_6": "Spozna, kako ostane na poti, ne moti živali in odnese smeti domov.",
+        "age_13": "Poveže mir, povodec, zapore poti in varovanje visokogorskih voda z občutljivostjo življenjskih okolij.",
+        "adult": "Razlikuje izbrana priporočila in obvezna pravila TNP ter razume pomen omejevanja motenj, odpadkov in vplivov obiska."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "0654ac98-ccda-42f7-9e86-e100e9ea6ee1",
+      "_kind": "native",
+      "_source_mtime": 1797401289.8537846,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 3,
+      "search_text": "kako se vede obiskovalec narodnega parka? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-15",
       "person": "Kako raketa poleti v vesolje?",

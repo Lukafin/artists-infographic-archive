@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-15",
-  "person": "Kako raketa poleti v vesolje?",
-  "image_filename": "KakoRaketaPoletiVVesolje-sl.png",
+  "date": "2026-12-16",
+  "person": "Kako se vede obiskovalec narodnega parka?",
+  "image_filename": "KakoSeVedeObiskovalecNarodnegaParka-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/rocket-thrust/",
-    "https://spaceplace.nasa.gov/launching-into-space/en/",
-    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket-grades-k-4/"
+    "https://www.tnp.si/sl/obisk-parka/informacije-za-obiskovalce/pravila-obnasanja/",
+    "https://www.tnp.si/media/1416/10_napotkov_za_odgovorno_in_skrbno_obiskovanje_narave.pdf",
+    "https://natura2000.gov.si/novica/vas-odgovoren-obisk-triglavskega-narodnega-parka-prispeva-k-ohranjanju-narave/"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -21,7 +21,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 290,
+  "total_entries": 291,
   "total_pages": 29,
   "per_page": 10
 }
