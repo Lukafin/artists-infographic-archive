@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-16",
-  "person": "Kako zobniki prenašajo gibanje?",
-  "image_filename": "KakoZobnikiPrenasajoGibanje-sl.png",
+  "date": "2026-12-17",
+  "person": "Kdo je pustil te stopinje?",
+  "image_filename": "KdoJePustilTeStopinje-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://make.cs.umass.edu/uc/gears.html",
-    "https://mae3.eng.ucsd.edu/machine-design/gear-ratios",
-    "https://www.sciencebuddies.org/stem-activities/candy-gears"
+    "https://www.woodlandtrust.org.uk/blog/animal-tracks-snow-print-identification",
+    "https://www.wildlifetrusts.org/how-identify/identify-tracks",
+    "https://www.wildlifetrusts.org/blog/guest/mammal-mysteries"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -21,7 +21,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 292,
+  "total_entries": 293,
   "total_pages": 30,
   "per_page": 10
 }

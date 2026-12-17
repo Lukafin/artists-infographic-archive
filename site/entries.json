@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 292,
+    "total_entries": 293,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 258
+      "age_6": 259
     },
     "category_counts": {
-      "school_poster": 104,
+      "school_poster": 105,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,83 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 243,
+      "sl": 244,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 292,
+      "infographic": 293,
       "podcast": 58,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-17",
+      "person": "Kdo je pustil te stopinje?",
+      "filename": "KdoJePustilTeStopinje-sl.png",
+      "image_filename": "KdoJePustilTeStopinje-sl.png",
+      "sources": [
+        "https://www.woodlandtrust.org.uk/blog/animal-tracks-snow-print-identification",
+        "https://www.wildlifetrusts.org/how-identify/identify-tracks",
+        "https://www.wildlifetrusts.org/blog/guest/mammal-mysteries"
+      ],
+      "original_article_url": null,
+      "title": "Kdo je pustil te stopinje?",
+      "summary": "Lisica in srna lahko v snegu pustita približno pet centimetrov dolgi stopinji. Kako ju ločimo? Pri lisici iščemo odtise štirih prstov in blazinice, pri srni pa dva podolgovata odtisa parkljev. Ena stopinja še ni zanesljiv dokaz.",
+      "age_suitability_details": {
+        "age_6": "Otrok prešteje prste v lisičji stopinji in opazi dva odtisa srninih parkljev.",
+        "age_13": "Primerja obliko podobno dolgih stopinj in razloži, zakaj sama dolžina ne določa vrste.",
+        "adult": "Razlikuje približne mere od zanesljive določitve vrste ter upošteva podobnost s sledmi psov in drugih vrst jelenjadi."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "3d0cfd82-bade-4e40-ab6d-e8793adfe263",
+      "_kind": "native",
+      "_source_mtime": 1797487441.6920888,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 3,
+      "search_text": "kdo je pustil te stopinje? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-16",
       "person": "Kako zobniki prenašajo gibanje?",
