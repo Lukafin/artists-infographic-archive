@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-18",
-  "person": "Kdo pospravi odpadlo listje?",
-  "image_filename": "KdoPospraviOdpadloListje-sl.png",
+  "date": "2026-12-19",
+  "person": "Od kocke do mreže",
+  "image_filename": "OdKockeDoMreze-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://ucanr.edu/blog/stanislaus-sprout/article/leave-leaves",
-    "https://extension.rutgers.edu/fs1369",
-    "https://ento.psu.edu/news/insect-life-under-the-leaves"
+    "https://mathworld.wolfram.com/Cube.html",
+    "https://mathworld.wolfram.com/Net.html",
+    "https://nrich.maths.org/problems/christmas-boxes"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -21,7 +21,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 294,
+  "total_entries": 295,
   "total_pages": 30,
   "per_page": 10
 }
