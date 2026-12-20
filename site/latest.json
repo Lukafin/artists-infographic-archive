@@ -1,16 +1,15 @@
 {
-  "date": "2026-12-19",
-  "person": "Od kocke do mreže",
-  "image_filename": "OdKockeDoMreze-sl.png",
+  "date": "2026-12-20",
+  "person": "Papirnati most: katera oblika nosi več?",
+  "image_filename": "PapirnatiMostKateraOblikaNosiVec-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://mathworld.wolfram.com/Cube.html",
-    "https://mathworld.wolfram.com/Net.html",
-    "https://nrich.maths.org/problems/christmas-boxes"
+    "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes",
+    "https://www.sciencebuddies.org/teacher-resources/lesson-plans/paper-bridge-design"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -21,7 +20,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 295,
+  "total_entries": 296,
   "total_pages": 30,
   "per_page": 10
 }
