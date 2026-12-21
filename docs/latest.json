@@ -1,15 +1,16 @@
 {
-  "date": "2026-12-20",
-  "person": "Papirnati most: katera oblika nosi več?",
-  "image_filename": "PapirnatiMostKateraOblikaNosiVec-sl.png",
+  "date": "2026-12-21",
+  "person": "Spletni oglas ali prava vsebina?",
+  "image_filename": "SpletniOglasAliPravaVsebina-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://science.anu.edu.au/engagement/science-lab-experiments-home-school/paper-bridge-challenge-science-strong-shapes",
-    "https://www.sciencebuddies.org/teacher-resources/lesson-plans/paper-bridge-design"
+    "https://consumer.ftc.gov/consumer-alerts/2023/09/blurred-ads-kids-teens-what-know",
+    "https://safe.si/sites/default/files/lahko_branje_zlozenka_varno_spletno_nakupovanje.pdf",
+    "https://consumer.ftc.gov/system/files/consumer_ftc_gov/pdf/AdLiteracy-Lesson-508.pdf"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -20,7 +21,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 296,
+  "total_entries": 297,
   "total_pages": 30,
   "per_page": 10
 }
