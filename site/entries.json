@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 297,
+    "total_entries": 298,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 263
+      "age_6": 264
     },
     "category_counts": {
-      "school_poster": 109,
+      "school_poster": 110,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,83 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 248,
+      "sl": 249,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 297,
+      "infographic": 298,
       "podcast": 58,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-22",
+      "person": "Zakaj ima Saturn obroče?",
+      "filename": "ZakajImaSaturnObroce-sl.png",
+      "image_filename": "ZakajImaSaturnObroce-sl.png",
+      "sources": [
+        "https://spaceplace.nasa.gov/saturn-rings/en/",
+        "https://science.nasa.gov/mission/cassini/faq/",
+        "https://science.nasa.gov/resource/saturns-rings-2/"
+      ],
+      "original_article_url": null,
+      "title": "Zakaj ima Saturn obroče?",
+      "summary": "Saturnovi obroči so od daleč videti kot trakovi. Od blizu bi videli množico ledenih delcev, ki vsak zase krožijo okoli planeta. Od kod so prišli?",
+      "age_suitability_details": {
+        "age_6": "Okoli Saturna krožijo drobna zrnca in veliki kosi ledu. Skupaj so videti kot obroči.",
+        "age_13": "Obroč ni trden trak. Vsak delec ima svojo tirnico okoli planeta.",
+        "adult": "Sestavo glavnih obročev poznamo bolje kot njihov izvor. Razpad lune je ena od možnih razlag za nastanek ledenih delcev."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "761569b5-81bf-4733-b0c0-79f30be13705",
+      "_kind": "native",
+      "_source_mtime": 1797919455.7586496,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 3,
+      "search_text": "zakaj ima saturn obroče? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-21",
       "person": "Spletni oglas ali prava vsebina?",

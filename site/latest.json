@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-21",
-  "person": "Spletni oglas ali prava vsebina?",
-  "image_filename": "SpletniOglasAliPravaVsebina-sl.png",
+  "date": "2026-12-22",
+  "person": "Zakaj ima Saturn obroče?",
+  "image_filename": "ZakajImaSaturnObroce-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://consumer.ftc.gov/consumer-alerts/2023/09/blurred-ads-kids-teens-what-know",
-    "https://safe.si/sites/default/files/lahko_branje_zlozenka_varno_spletno_nakupovanje.pdf",
-    "https://consumer.ftc.gov/system/files/consumer_ftc_gov/pdf/AdLiteracy-Lesson-508.pdf"
+    "https://spaceplace.nasa.gov/saturn-rings/en/",
+    "https://science.nasa.gov/mission/cassini/faq/",
+    "https://science.nasa.gov/resource/saturns-rings-2/"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -21,7 +21,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 297,
+  "total_entries": 298,
   "total_pages": 30,
   "per_page": 10
 }
