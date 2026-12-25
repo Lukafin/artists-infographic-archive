@@ -1,15 +1,17 @@
 {
-  "date": "2026-12-24",
-  "person": "Živalska preobleka: kako deluje kamuflaža?",
-  "image_filename": "ZivalskaPreoblekaKakoDelujeKamuflaza-sl.png",
+  "date": "2026-12-25",
+  "person": "Delfin in riba: podobna oblika, drugačno življenje",
+  "image_filename": "DelfinInRibaPodobnaOblikaDrugacnoZivljenje-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://animals.sandiegozoo.org/animals/stick-insect",
-    "https://animals.sandiegozoo.org/animals/poison-frog"
+    "https://oceanservice.noaa.gov/facts/dolphin.html",
+    "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna",
+    "https://repository.library.noaa.gov/view/noaa/37757/noaa_37757_DS1.pdf",
+    "https://seaworld.org/animals/facts/mammals/bottlenose-dolphin/"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -20,7 +22,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 300,
+  "total_entries": 301,
   "total_pages": 30,
   "per_page": 10
 }
