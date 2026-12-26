@@ -1,6 +1,6 @@
 {
   "summary": {
-    "total_entries": 301,
+    "total_entries": 302,
     "categories": [
       "artist",
       "nobel_prize",
@@ -20,10 +20,10 @@
       "adult"
     ],
     "age_suitability_counts": {
-      "age_6": 267
+      "age_6": 268
     },
     "category_counts": {
-      "school_poster": 113,
+      "school_poster": 114,
       "artist": 56,
       "scientist": 112,
       "sport": 10,
@@ -31,17 +31,82 @@
       "science_news": 8
     },
     "language_counts": {
-      "sl": 252,
+      "sl": 253,
       "de": 15,
       "en": 34
     },
     "format_counts": {
-      "infographic": 301,
+      "infographic": 302,
       "podcast": 58,
       "interactive_site": 1
     }
   },
   "entries": [
+    {
+      "date": "2026-12-26",
+      "person": "Kaj je severni sij?",
+      "filename": "KajJeSeverniSij-sl.png",
+      "image_filename": "KajJeSeverniSij-sl.png",
+      "sources": [
+        "https://spaceplace.nasa.gov/aurora/en/",
+        "https://www.spaceweather.gov/phenomena/aurora"
+      ],
+      "original_article_url": null,
+      "title": "Kaj je severni sij?",
+      "summary": "Zakaj nad severom zapleše svetlobna zavesa? Od Sončevega vetra sledimo poti energije do trkov elektronov z delci zraka, ob katerih visoko nad nami zažari ozračje.",
+      "age_suitability_details": {
+        "age_6": "Visoko na nebu lahko zrak zažari kot zelena zavesa.",
+        "age_13": "Magnetno polje usmerja elektrone proti polarnim območjem. Ob trkih z delci zraka jim predajo energijo.",
+        "adult": "Sončev veter dovaja energijo magnetosferi. Pospešeni elektroni vzbudijo atome in molekule, ki ob prehodu v nižja energijska stanja oddajajo svetlobo."
+      },
+      "age_suitability_levels": [
+        {
+          "key": "age_6",
+          "label": "Age 6",
+          "target_age": 6,
+          "complexity": "simple",
+          "guidance": "Use concrete, playful, one-sentence explanations with very little abstraction; this is the current kid-friendly level."
+        },
+        {
+          "key": "age_13",
+          "label": "Age 13",
+          "target_age": 13,
+          "complexity": "intermediate",
+          "guidance": "Use richer context, cause-and-effect, dates, and terms a curious early teenager can understand without specialist knowledge."
+        },
+        {
+          "key": "adult",
+          "label": "Adults",
+          "target_age": null,
+          "complexity": "advanced",
+          "guidance": "Use accurate adult-level context, nuance, historical trade-offs, field-specific terminology when helpful, and why the person matters."
+        }
+      ],
+      "category": "school_poster",
+      "award_year": null,
+      "award_field": null,
+      "language": "sl",
+      "assignment_id": "8ebb7671-4307-4597-b65f-075a5497b3ce",
+      "_kind": "native",
+      "_source_mtime": 1798264996.74878,
+      "category_label": "Šolski plakat",
+      "category_class": "school-poster",
+      "language_label": "SL",
+      "age_suitability_keys": [
+        "age_6"
+      ],
+      "age_suitability_labels_en": [
+        "Ages 6+"
+      ],
+      "age_suitability_labels_sl": [
+        "6+ let"
+      ],
+      "source_count": 2,
+      "search_text": "kaj je severni sij? school_poster šolski plakat sl age_6 ages 6+ 6+ let",
+      "formats": [
+        "infographic"
+      ]
+    },
     {
       "date": "2026-12-25",
       "person": "Delfin in riba: podobna oblika, drugačno življenje",

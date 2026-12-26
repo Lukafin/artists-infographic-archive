@@ -1,17 +1,15 @@
 {
-  "date": "2026-12-25",
-  "person": "Delfin in riba: podobna oblika, drugačno življenje",
-  "image_filename": "DelfinInRibaPodobnaOblikaDrugacnoZivljenje-sl.png",
+  "date": "2026-12-26",
+  "person": "Kaj je severni sij?",
+  "image_filename": "KajJeSeverniSij-sl.png",
   "category": "school_poster",
   "category_label": "Šolski plakat",
   "language": "sl",
   "language_label": "SL",
   "original_article_url": null,
   "sources": [
-    "https://oceanservice.noaa.gov/facts/dolphin.html",
-    "https://www.fisheries.noaa.gov/species/western-atlantic-bluefin-tuna",
-    "https://repository.library.noaa.gov/view/noaa/37757/noaa_37757_DS1.pdf",
-    "https://seaworld.org/animals/facts/mammals/bottlenose-dolphin/"
+    "https://spaceplace.nasa.gov/aurora/en/",
+    "https://www.spaceweather.gov/phenomena/aurora"
   ],
   "age_suitability_keys": [
     "age_6"
@@ -22,7 +20,7 @@
   "age_suitability_labels_sl": [
     "6+ let"
   ],
-  "total_entries": 301,
-  "total_pages": 30,
+  "total_entries": 302,
+  "total_pages": 31,
   "per_page": 10
 }
